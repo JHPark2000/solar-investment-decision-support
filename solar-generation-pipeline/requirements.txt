@@ -1,7 +1,0 @@
-pandas>=2.0
-numpy>=1.25
-scikit-learn>=1.4
-requests>=2.31
-folium>=0.14
-python-dotenv>=1.0
-pytest>=8.0
