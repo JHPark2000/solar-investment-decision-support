@@ -5,6 +5,8 @@
 
 [담당 과업] 태양광 발전량 예측 ML 모델링 및 솔루션 개념도/활용 시나리오 일부 구체화
 
+## 발표자료 원본: https://drive.google.com/file/d/1kg2JSAc50JcCy3QBhGH0OGseCd8pGN8f/view?usp=sharing
+
 
 ## 흐름
 
